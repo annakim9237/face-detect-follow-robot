@@ -2,6 +2,10 @@
 
 An autonomous robot system with face recognition and tracking capabilities. Built with OpenCV and YOLO to identify and follow specific individuals.
 
+
+[![**Watch the video**](https://img.shields.io/badge/▶️%20Play%20Demo%20Video-blue?style=for-the-badge)](https://drive.google.com/file/d/1utfABIncloF9ycNS5VVR6UQAQ3fVVdho/view?usp=sharing)
+
+
 ## Key Features
 
 - **Face Registration & Recognition**: Face detection and registration using Haar Cascade
